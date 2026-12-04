@@ -21,6 +21,7 @@ public class HeapSort {
             this.heapSize = 0;
         }
         void heapSort() {
+            // Build the heap
         }
     }
 
